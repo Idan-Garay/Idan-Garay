@@ -1,17 +1,12 @@
 <h1 align="center">Hi 👋, I'm Idan</h1>
 <h3 align="center">A full-stack software engineer</h3>
 
-- 🔭 I’m currently working on my [Twitter Clone App](https://hive-sepia-five.vercel.app)
 
-- 🌱 I’m currently learning **Next.js**
-
-- 👨‍💻 Get to know me at [https://idanjoshua.com](https://idanjoshua.com)
+- 👨‍💻 Get to know me at [https://idanjoshua.dev](https://idanjoshua.dev)
 
 - 💬 Ask me about **React, Javascript, and Data Structures**
 
 - 📫 How to reach me **garayidan@gmail.com**
-
-- 📄 Know about my experiences [https://idanjoshua.com](https://idanjoshua.com)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
